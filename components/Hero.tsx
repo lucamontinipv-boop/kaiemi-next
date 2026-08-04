@@ -4,10 +4,6 @@ export default function Hero() {
       <div className="hero-blob blob-1" />
       <div className="hero-blob blob-2" />
 
-      <div className="hero-top-image reveal">
-        <img src="/images/foto-1.jpg" alt="Kaiemi Coaching" />
-      </div>
-
       <div className="container hero-inner">
         <h1 className="reveal">
           Costruisci il tuo personal brand.{" "}
@@ -31,7 +27,7 @@ export default function Hero() {
         <div className="hero-stats-grid reveal">
           <div className="hero-stat-card">
             <strong>4+1</strong>
-            <span>Sessioni live</span>
+            <span>Lezioni live</span>
           </div>
 
           <div className="hero-stat-card">
