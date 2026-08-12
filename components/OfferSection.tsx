@@ -21,6 +21,7 @@ export default function OfferSection() {
             <div className="offer-item"><span className="check">✓</span> Strategia personal brand</div>
             <div className="offer-item"><span className="check">✓</span> Metodo contenuti: hook, struttura, editing</div>
             <div className="offer-item"><span className="check">✓</span> Community, fiducia e prime monetizzazioni</div>
+            <div className="offer-item"><span className="check">✓</span> Accesso alla tua app personale Kaiemi</div>
           </div>
           <a href="#finale" className="btn btn-primary btn-block">Scrivimi su WhatsApp per maggiori info</a>
         </div>

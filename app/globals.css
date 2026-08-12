@@ -582,3 +582,344 @@ footer{padding:36px 0;text-align:center;font-size:.85rem;color:var(--body-text-s
     font-size:.7rem;
   }
 }
+
+/* Kaiemi app */
+.kaiemi-app{
+  overflow:hidden;
+  background:var(--cream);
+}
+
+.kaiemi-app-grid{
+  display:grid;
+  grid-template-columns:1.04fr .96fr;
+  gap:clamp(44px,7vw,84px);
+  align-items:center;
+}
+
+.kaiemi-app-copy h2{
+  font-size:clamp(2rem,4.8vw,3.15rem);
+  margin-top:10px;
+  max-width:620px;
+}
+
+.kaiemi-app-intro{
+  max-width:610px;
+  margin:18px 0 0;
+  color:var(--body-text);
+  font-size:1.03rem;
+  line-height:1.72;
+}
+
+.kaiemi-app-platforms{
+  width:fit-content;
+  margin-top:22px;
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  padding:10px 15px;
+  border:1px solid var(--line);
+  background:var(--card);
+  color:var(--charcoal);
+  font-size:.86rem;
+  font-weight:800;
+}
+
+.kaiemi-app-features{
+  display:grid;
+  gap:18px;
+  margin-top:30px;
+  max-width:620px;
+}
+
+.kaiemi-app-feature{
+  display:grid;
+  grid-template-columns:44px 1fr;
+  gap:14px;
+  align-items:start;
+}
+
+.kaiemi-app-feature-icon{
+  width:44px;
+  height:44px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:var(--charcoal);
+  color:var(--tangerine);
+  border-radius:14px;
+}
+
+.kaiemi-app-feature h3{
+  font-family:"Plus Jakarta Sans", sans-serif;
+  font-size:1rem;
+  line-height:1.3;
+  letter-spacing:0;
+  margin:1px 0 4px;
+}
+
+.kaiemi-app-feature p{
+  margin:0;
+  color:var(--body-text);
+  font-size:.92rem;
+  line-height:1.55;
+}
+
+.kaiemi-app-visual{
+  position:relative;
+  min-height:560px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.app-phone{
+  position:relative;
+  z-index:3;
+  width:min(314px,78vw);
+  padding:10px;
+  border-radius:42px;
+  background:var(--charcoal);
+  box-shadow:0 34px 72px -34px rgba(34,34,34,.48);
+  transform:rotate(2deg);
+}
+
+.app-phone-speaker{
+  position:absolute;
+  z-index:5;
+  top:18px;
+  left:50%;
+  width:72px;
+  height:7px;
+  border-radius:99px;
+  transform:translateX(-50%);
+  background:rgba(250,243,225,.22);
+}
+
+.app-phone-screen{
+  min-height:540px;
+  padding:42px 18px 20px;
+  border-radius:34px;
+  overflow:hidden;
+  background:linear-gradient(180deg,#FFF9EA 0%,#F5E7C6 100%);
+}
+
+.app-mini-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding-bottom:18px;
+  border-bottom:1px solid rgba(34,34,34,.1);
+}
+
+.app-mini-logo{
+  font-family:"Baloo 2",sans-serif;
+  font-size:1.25rem;
+  font-weight:800;
+  color:var(--charcoal);
+}
+
+.app-mini-dot{
+  width:30px;
+  height:30px;
+  border-radius:50%;
+  background:var(--tangerine);
+  box-shadow:inset 0 0 0 8px rgba(250,243,225,.68);
+}
+
+.app-mini-welcome{
+  display:grid;
+  gap:4px;
+  padding:22px 2px 18px;
+}
+
+.app-mini-welcome span{
+  color:var(--body-text-soft);
+  font-size:.68rem;
+  font-weight:800;
+  text-transform:uppercase;
+  letter-spacing:.1em;
+}
+
+.app-mini-welcome strong{
+  font-family:"Baloo 2",sans-serif;
+  font-size:1.35rem;
+  line-height:1.12;
+  color:var(--charcoal);
+}
+
+.app-mini-card{
+  margin-top:12px;
+  padding:15px;
+  background:rgba(255,249,234,.92);
+  border:1px solid rgba(34,34,34,.09);
+  box-shadow:0 12px 30px -24px rgba(34,34,34,.42);
+}
+
+.app-mini-card-main{
+  background:var(--charcoal);
+  color:var(--cream);
+}
+
+.app-mini-label{
+  display:block;
+  margin-bottom:11px;
+  color:var(--body-text-soft);
+  font-size:.64rem;
+  font-weight:900;
+  text-transform:uppercase;
+  letter-spacing:.09em;
+}
+
+.app-mini-card-main .app-mini-label{color:rgba(250,243,225,.58);}
+
+.app-mini-row{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.app-mini-icon{
+  width:36px;
+  height:36px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 auto;
+  background:var(--tangerine);
+  color:var(--charcoal);
+  border-radius:11px;
+}
+
+.app-mini-lines{
+  flex:1;
+  display:grid;
+  gap:7px;
+}
+
+.app-mini-lines span{
+  display:block;
+  height:7px;
+  border-radius:99px;
+  background:rgba(250,243,225,.78);
+}
+
+.app-mini-lines span:last-child{
+  width:58%;
+  background:rgba(250,243,225,.3);
+}
+
+.app-mini-task{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  margin-top:8px;
+}
+
+.app-mini-task span{
+  width:15px;
+  height:15px;
+  flex:0 0 auto;
+  border:2px solid var(--tangerine);
+  border-radius:50%;
+}
+
+.app-mini-task i{
+  display:block;
+  width:74%;
+  height:7px;
+  border-radius:99px;
+  background:rgba(34,34,34,.14);
+}
+
+.app-mini-task:last-child i{width:56%;}
+
+.app-mini-materials{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.app-mini-materials span{
+  width:34px;
+  height:34px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 auto;
+  color:var(--tangerine);
+  background:var(--cream-soft);
+  border-radius:10px;
+}
+
+.app-mini-materials i{
+  display:block;
+  width:60%;
+  height:7px;
+  border-radius:99px;
+  background:rgba(34,34,34,.14);
+}
+
+.app-orbit{
+  position:absolute;
+  z-index:1;
+  border-radius:50%;
+  border:1px solid rgba(255,109,31,.2);
+  pointer-events:none;
+}
+
+.app-orbit-one{
+  width:420px;
+  height:420px;
+  background:rgba(255,109,31,.06);
+}
+
+.app-orbit-two{
+  width:520px;
+  height:520px;
+  border-color:rgba(34,34,34,.07);
+}
+
+@media (max-width:860px){
+  .kaiemi-app-grid{
+    grid-template-columns:1fr;
+    gap:34px;
+  }
+
+  .kaiemi-app-copy{
+    text-align:center;
+  }
+
+  .kaiemi-app-copy h2,
+  .kaiemi-app-intro,
+  .kaiemi-app-features{
+    margin-left:auto;
+    margin-right:auto;
+  }
+
+  .kaiemi-app-platforms{
+    margin-left:auto;
+    margin-right:auto;
+  }
+
+  .kaiemi-app-feature{
+    text-align:left;
+  }
+
+  .kaiemi-app-visual{
+    min-height:520px;
+  }
+}
+
+@media (max-width:640px){
+  .kaiemi-app-grid{gap:24px;}
+  .kaiemi-app-intro{font-size:.96rem;}
+  .kaiemi-app-features{gap:16px;margin-top:26px;}
+  .kaiemi-app-feature{grid-template-columns:40px 1fr;gap:12px;}
+  .kaiemi-app-feature-icon{width:40px;height:40px;border-radius:12px;}
+  .kaiemi-app-feature p{font-size:.87rem;}
+  .kaiemi-app-visual{min-height:500px;}
+  .app-phone{width:min(286px,82vw);}
+  .app-phone-screen{min-height:500px;padding-left:15px;padding-right:15px;}
+  .app-orbit-one{width:340px;height:340px;}
+  .app-orbit-two{width:430px;height:430px;}
+}

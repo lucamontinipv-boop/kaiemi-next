@@ -1,5 +1,6 @@
 import AntiFuffaSection from "@/components/AntiFuffaSection";
 import AboutNoemiSection from "@/components/AboutNoemiSection";
+import AppSection from "@/components/AppSection";
 import AuthoritySection from "@/components/AuthoritySection";
 import FaqSection from "@/components/FaqSection";
 import Footer from "@/components/Footer";
@@ -23,6 +24,7 @@ export default function Home() {
         <MethodSection />
         <LearnSection />
         <OfferSection />
+        <AppSection />
         <AntiFuffaSection />
         <AboutNoemiSection />
         <AuthoritySection />
