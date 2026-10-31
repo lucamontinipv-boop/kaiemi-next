@@ -45,7 +45,7 @@ export default function ProblemSection() {
 
     let groupWidth = 0;
     let offset = 0;
-    let speed = 36;
+    const speed = 36;
     let lastTime = performance.now();
     let paused = false;
     let dragging = false;

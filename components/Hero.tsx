@@ -26,7 +26,7 @@ export default function Hero() {
 
         <div className="hero-stats-grid reveal">
           <div className="hero-stat-card">
-            <strong>4+1</strong>
+            <strong>5</strong>
             <span>Lezioni live</span>
           </div>
 

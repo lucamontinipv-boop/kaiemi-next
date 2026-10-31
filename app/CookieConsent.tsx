@@ -59,17 +59,18 @@ export default function CookieConsent() {
 
     if (savedChoice === "accepted") {
       updateGoogleConsent("granted");
-      setChoice("accepted");
-      return;
-    }
-
-    if (savedChoice === "rejected") {
+    } else if (savedChoice === "rejected") {
       updateGoogleConsent("denied");
-      setChoice("rejected");
-      return;
     }
 
-    setShowPanel(true);
+    queueMicrotask(() => {
+      if (savedChoice === "accepted" || savedChoice === "rejected") {
+        setChoice(savedChoice);
+        return;
+      }
+
+      setShowPanel(true);
+    });
   }, []);
 
   function acceptCookies() {

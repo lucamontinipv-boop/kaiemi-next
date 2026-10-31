@@ -15,8 +15,7 @@ export default function OfferSection() {
             <span className="offer-slots">Massimo 5 persone al mese</span>
           </div>
           <div className="offer-details">
-            <div className="offer-item"><span className="check">✓</span> 4 sessioni individuali</div>
-            <div className="offer-item"><span className="check">✓</span> 1 sessione follow-up</div>
+            <div className="offer-item"><span className="check">✓</span> 5 sessioni individuali</div>
             <div className="offer-item"><span className="check">✓</span> Analisi profilo</div>
             <div className="offer-item"><span className="check">✓</span> Strategia personal brand</div>
             <div className="offer-item"><span className="check">✓</span> Metodo contenuti: hook, struttura, editing</div>
