@@ -1,21 +1,12 @@
 "use client";
 
-import { useMemo, useState } from "react";
-
-const WHATSAPP_NUMBER = "393664677155";
-const BASE_MESSAGE = "Ciao Noemi, ho visto Kaiemi Coaching e vorrei capire se il percorso può aiutarmi a costruire il mio personal brand su Instagram.";
+import { useState } from "react";
 
 export default function WhatsappCta() {
   const [referralCode, setReferralCode] = useState("");
 
-  const whatsappLink = useMemo(() => {
-    let message = BASE_MESSAGE;
-    const code = referralCode.trim();
-    if (code.length > 0) {
-      message += ` Codice referral: ${code}`;
-    }
-    return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-  }, [referralCode]);
+  const code = referralCode.trim();
+  const whatsappLink = code ? `/vai/whatsapp#ref=${encodeURIComponent(code)}` : "/vai/whatsapp";
 
   return (
     <section className="finale" id="finale">
